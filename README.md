@@ -82,6 +82,34 @@ Agent 间禁止互相唤醒）见 SKILL.md。
 | 身份代建 / 消息网关 / 坑清单   | `EXTENSIONS.md`                                    |
 | 版本变更记录                   | `VERSION.md`（近期）/ `VERSION-HISTORY.md`（早期） |
 
+## 效果图
+
+### 拉入群聊
+
+![alt text](微信图片_20261130103721_35_752.png)
+
+### 支持管理多个项目
+
+![alt text](image.png)
+
+### 生成设计图 UI 闸门拦截
+
+让我敲定放置Agent不断循环浪费token
+![alt text](image-1.png)
+
+### 在飞书上的多维表格 看到我的项目进度
+
+![alt text](image-2.png)
+![alt text](image-3.png)
+
+### 把每个项目的数据资产 沉淀到 飞书云盘
+
+![alt text](image-4.png)
+
+### 每个职业agent-自己的项目经验 总结，自我进化环节
+
+![alt text](image-5.png)
+
 ## 许可证
 
 [MIT](LICENSE) © 2026 sevin
